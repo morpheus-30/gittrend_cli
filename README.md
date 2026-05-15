@@ -2,6 +2,9 @@
 
 A small Python command-line tool for finding recently created GitHub repositories with the most stars. Results are shown in a Rich table with repository names, links, stars, language, forks, and descriptions.
 
+# Project URL
+[https://roadmap.sh/projects/github-trending-cli](https://roadmap.sh/projects/github-trending-cli)
+
 ## Features
 
 - Fetches repositories from the GitHub Search API
